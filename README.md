@@ -4,6 +4,8 @@ Computer Science at Montclair State University ('28). I build full-stack web app
 
 **Open to software engineering internships and early-career roles.**
 
+**Now:** building DoIt, an offline-first mobile app (Expo, React Native, Supabase), and the [ColorStack chapter site](https://github.com/Neo-Land/colorstack-msu) at Montclair State.
+
 [Portfolio](https://nehemiaslandaverde.com) · [LinkedIn](https://www.linkedin.com/in/nehemiaslandaverde/) · [Résumé](https://nehemiaslandaverde.com/Nehemias-Landaverde-Resume.pdf)
 
 ---
@@ -25,7 +27,7 @@ Mobile-first app that turns hobbies into habits: starter plans, one-tap tiny win
 </td>
 <td width="50%" valign="top">
 
-**[Gamify.Life](https://github.com/Neo-Land/Gamify-Life)**
+**[Gamify.Life](https://gamify-life-amber.vercel.app)**
 
 <a href="https://gamify-life-amber.vercel.app"><img src="assets/gamify.png" alt="Gamify.Life home screen"></a>
 
@@ -38,7 +40,7 @@ A retro desktop RPG for real-life hobbies: 121 skills across 10 hobbies as prere
 <tr>
 <td width="50%" valign="top">
 
-**[This portfolio](https://github.com/Neo-Land/personal-website)**
+**[This portfolio](https://github.com/Neo-Land/ThisIsNehemias)**
 
 <a href="https://nehemiaslandaverde.com"><img src="assets/rooftop.jpg" alt="3D rooftop portfolio at golden hour"></a>
 
@@ -60,6 +62,12 @@ A game season-pass screen in Unreal Engine 5: 20 reward tiers, free and premium 
 </td>
 </tr>
 </table>
+
+### Also built
+
+- **[AI Research Radar](https://github.com/Neo-Land/ai-research-radar)**: ask a question about AI, get a cited plain-language brief from the latest arXiv papers. Hybrid retrieval and reranking, with measured retrieval and faithfulness evals.
+- **[LazyGenius](https://github.com/Neo-Land/LazyGenius)**: an agent harness that turns lecture slides into verified summaries with slide citations.
+- **[DoYouUnderSTAND](https://github.com/Neo-Land/DoYouUnderSTAND)**: strike a pose, summon your Stand. Webcam pose and ASL recognition with MediaPipe and scikit-learn.
 
 ### Tools I use
 
